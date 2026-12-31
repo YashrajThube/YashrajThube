@@ -1,0 +1,45 @@
+name: 3D contribution graph
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # 12:00 AM IST, every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-3d.yml"
+      - ".github/profile-3d-settings.json"
+      - ".github/svgo.config.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      - name: Shrink the SVGs
+        run: npx --yes svgo@4 --config .github/svgo.config.mjs -f profile-3d-contrib
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update 3D contribution graph"
+            git pull --rebase
+            git push
+          fi

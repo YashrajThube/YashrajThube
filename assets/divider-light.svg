@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-labelledby="t d">
+<title id="t">Section divider</title>
+<desc id="d">A flowing cyan and violet wave.</desc>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif}
+.still{display:none}
+.w{animation:slide 8s linear infinite}.w2{animation-duration:10s}.w3{animation-duration:6s}@keyframes slide{to{transform:translateX(-600px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}.still{display:inline}}
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#0891B2"/><stop offset="1" stop-color="#7C3AED"/></linearGradient><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".15" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="60"><rect width="1200" height="60" fill="url(#fade)"/></mask></defs>
+<g mask="url(#m)" fill="none" stroke-linecap="round"><path class="w w1" d="M0 30q75 -30 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0" stroke="url(#g)" stroke-width="3.5"/><path class="w w2" d="M-75 32q75 24 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0" stroke="#312E81" stroke-width="2.5" opacity=".75"/><path class="w w3" d="M-150 28q75 -18 150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0 t150 0" stroke="url(#g)" stroke-width="1.5" opacity=".6"/></g>
+</svg>
