@@ -33,25 +33,52 @@ I’m an **AI/ML Engineer** who builds end-to-end systems across data analysis, 
 
 <div align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile.svg">
-  <img src="assets/tech-stack.svg" width="100%" alt="Core technologies: Python, TensorFlow, Scikit-learn, OpenCV, FastAPI, Flask, React, TypeScript, PostgreSQL, MySQL, Docker, Git, GitHub, HTML, CSS"/>
+  <source media="(max-width: 600px)" srcset="assets/ai-stack-mobile.svg">
+  <img src="assets/ai-stack.svg" width="100%" alt="AI engineering stack as six 3D layers: Data, Machine Learning, Deep Learning, Gen AI and LLM, RAG, and Agentic AI with LangChain, LangGraph and MCP"/>
 </picture>
 </div>
 
-**GenAI and agents**<br>
-`LLMs` `RAG` `AI Agents` `LangChain` `LangGraph` `FAISS` `pgvector` `Prompt Engineering` `Groq` `Gemini`
+### 🧩 Skills in detail
 
-**Machine learning and deep learning**<br>
-`Scikit-learn` `XGBoost` `TensorFlow` `Keras` `CNN` `LSTM` `OpenCV` `MLflow`
+<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tech-stack-mobile.svg">
+  <img src="assets/tech-stack.svg" width="100%" alt="Animated skill cards: Python, Data Analysis, Power BI, MySQL, PostgreSQL, Machine Learning, Deep Learning, Gen AI and LLM, RAG, Agentic AI, MCP, LangChain, LangGraph, Backend and APIs, Web and DevOps"/>
+</picture>
+</div>
 
-**Data and analytics**<br>
-`Python` `Pandas` `NumPy` `SQL` `Power BI` `Streamlit` `EDA` `RFM` `Customer Lifetime Value`
+### 🔗 How the pieces fit: agentic RAG with MCP
 
-**Backend and APIs**<br>
-`FastAPI` `Flask` `REST APIs` `SQLAlchemy` `Pydantic` `PostgreSQL` `MySQL`
+<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/agent-flow-mobile.svg">
+  <img src="assets/agent-flow.svg" width="100%" alt="Concept diagram: a user question goes to a LangGraph agent, which uses RAG search, an LLM and MCP tools, then returns a grounded answer"/>
+</picture>
+</div>
 
-**Frontend and tools**<br>
-`React` `TypeScript` `HTML` `CSS` `Git` `GitHub` `Docker` `Jupyter` `CI/CD`
+<details>
+<summary><b>📋 Full skill list (text)</b></summary>
+<br>
+
+| Area | Skills |
+|---|---|
+| **Python** | Python, NumPy, Pandas, Jupyter, Pydantic |
+| **Data analysis** | EDA, SQL, Feature Engineering, RFM, Customer Lifetime Value, Streamlit |
+| **Power BI** | Sales KPIs, product analysis, customer segmentation, payment analytics dashboards |
+| **MySQL** | Schema design, SQL queries, pagination, product catalog APIs |
+| **PostgreSQL** | PostgreSQL, pgvector, SQLAlchemy, Alembic, structured data lookups |
+| **Machine learning** | Scikit-learn, XGBoost, Random Forest, SVM, MLflow |
+| **Deep learning** | TensorFlow, Keras, CNN, LSTM, Siamese Networks, OpenCV |
+| **Generative AI and LLMs** | LLMs, Prompt Engineering, Groq, Gemini, Sentence Transformers |
+| **RAG** | FAISS, pgvector, embeddings, hybrid retrieval, reranking, cited answers |
+| **Agentic AI** | AI Agents, tool calling, multi-agent workflows, evaluation |
+| **MCP** | Model Context Protocol: tool and context integration |
+| **LangChain** | Retrievers, tools, chains, RAG flows |
+| **LangGraph** | State graphs, routing, bounded tool execution, agent loops |
+| **Backend and APIs** | FastAPI, Flask, REST APIs |
+| **Frontend and tools** | React, TypeScript, HTML, CSS, Git, GitHub, Docker, CI/CD |
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider.svg">
